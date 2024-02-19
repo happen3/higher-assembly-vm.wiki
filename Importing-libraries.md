@@ -32,3 +32,20 @@ Here's an example logarithm program:
     "END DATA"
 ]
 ```
+# Importing from the standard library
+
+Now, if you have seen the previous example, you have seen in the "@INCLUDE", that there is the argument: "<math>".
+
+It's fully normal, because when you import from the standard library, you should add a `<` at the beginging and a `>` at the end.
+
+The standard library contains many built-in modules to be imported, and they're typically located in `lib` folder.
+
+For instance, here's the code of sqrt.hae:
+
+```python
+# sqrt.hae
+import math
+if command == "SQRT":
+    a = rom[position]
+    reg[16] = math.sqrt(a)
+```
